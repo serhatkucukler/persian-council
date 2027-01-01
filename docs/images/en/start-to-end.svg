@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" width="1200" height="852" role="img" aria-labelledby="t d">
+<title id="t">From one question to one decision in six steps</title>
+<desc id="d">Six numbered steps with the library example. 1 The user types the decision: late fees, options A, B and C. 2 The model writes two papers, the brief and the notes. 3 Four voices answer apart: Drunk Ares chooses A, the other three choose C. 4 Two referees rule: both rule for C. 5 Hamartia checks the blind spot: proceed with a guard, one page with every task, a name and the hours. 6 The writer gives one report: C, one free month with a fixed last day.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-5B5E68" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B5E68"/></marker><pattern id="tarali-0" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE9E2"/><rect width="4" height="12" fill="#E9BCAC"/></pattern><pattern id="tarali-1" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E4EDF8"/><rect width="4" height="12" fill="#AFC7E4"/></pattern></defs>
+<rect width="1200" height="852" rx="18" fill="#F7F4EE"/>
+<text x="56" y="88" class="h b" font-size="40" fill="#22252E" data-w="1088">From one question to one decision in six steps</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5B5E68" data-w="1088">The library example, as it went in a real run.</text>
+<rect x="56" y="164" width="328" height="290" rx="12" fill="#FFFFFF" stroke="#6A4480" stroke-width="3"/>
+<circle cx="88" cy="198" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="88" y="205" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="118" y="206" class="s b" font-size="21" fill="#6A4480" data-w="252">The user asks</text>
+<path d="M99 382L96 439" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M125 382L128 439" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M82 388V326a30 28 0 0 1 60 0V388z" fill="#6A4480"/>
+<path d="M136 326L172 316" stroke="#6A4480" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M88 326L71 370" stroke="#6A4480" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="112" cy="270" r="27" fill="#F1E8F6" stroke="#6A4480" stroke-width="4"/>
+<path d="M85 264a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#6A4480"/>
+<circle cx="104" cy="274" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="122" cy="274" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<rect x="164" y="240" width="204" height="176" rx="8" fill="#F1E8F6" stroke="#6A4480" stroke-width="2"/>
+<text x="178" y="270" class="s" font-size="19" fill="#22252E" data-w="186">Late fees:</text>
+<text x="178" y="295" class="s" font-size="19" fill="#22252E" data-w="186">A) scrap them</text>
+<text x="178" y="321" class="s" font-size="19" fill="#22252E" data-w="186">B) keep them</text>
+<text x="178" y="346" class="s" font-size="19" fill="#22252E" data-w="186">C) one free month</text>
+<rect x="436" y="164" width="328" height="290" rx="12" fill="#FFFFFF" stroke="#6A4480" stroke-width="3"/>
+<circle cx="468" cy="198" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="468" y="205" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="498" y="206" class="s b" font-size="21" fill="#6A4480" data-w="252">Two papers</text>
+<rect x="456" y="240" width="136" height="176" rx="5" fill="#F7F4EE" stroke="#948D80" stroke-width="3"/>
+<text x="468" y="272" class="h b" font-size="21" fill="#22252E" data-w="112">Brief</text>
+<text x="468" y="308" class="s" font-size="19" fill="#22252E" data-w="118">members</text>
+<text x="468" y="333" class="s" font-size="19" fill="#22252E" data-w="118">overdue</text>
+<text x="468" y="359" class="s" font-size="19" fill="#22252E" data-w="118">income</text>
+<rect x="608" y="240" width="136" height="176" rx="5" fill="#F7F4EE" stroke="#948D80" stroke-width="3"/>
+<text x="620" y="272" class="h b" font-size="21" fill="#22252E" data-w="112">Notes</text>
+<text x="620" y="308" class="s" font-size="19" fill="#22252E" data-w="118">open to all</text>
+<text x="620" y="333" class="s" font-size="19" fill="#22252E" data-w="118">says yes</text>
+<text x="620" y="359" class="s" font-size="19" fill="#22252E" data-w="118">too fast</text>
+<rect x="816" y="164" width="328" height="290" rx="12" fill="#FFFFFF" stroke="#6A4480" stroke-width="3"/>
+<circle cx="848" cy="198" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="848" y="205" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="878" y="206" class="s b" font-size="21" fill="#6A4480" data-w="252">Four voices, apart</text>
+<rect x="834" y="234" width="292" height="44" rx="8" fill="url(#tarali-0)" stroke="#9C3A1F" stroke-width="2"/>
+<rect x="842" y="240" width="276" height="32" rx="5" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="852" y="264" class="s" font-size="20" fill="#9C3A1F" data-w="190">Drunk Ares</text>
+<text x="1104" y="264" class="s b" font-size="22" fill="#9C3A1F" text-anchor="end" data-w="30">A</text>
+<rect x="834" y="286" width="292" height="44" rx="8" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="2"/>
+<text x="852" y="316" class="s" font-size="20" fill="#9C3A1F" data-w="190">Sober Ares</text>
+<text x="1104" y="316" class="s b" font-size="22" fill="#9C3A1F" text-anchor="end" data-w="30">C</text>
+<rect x="834" y="338" width="292" height="44" rx="8" fill="url(#tarali-1)" stroke="#1F4E8C" stroke-width="2"/>
+<rect x="842" y="344" width="276" height="32" rx="5" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="852" y="368" class="s" font-size="20" fill="#1F4E8C" data-w="190">Drunk Athena</text>
+<text x="1104" y="368" class="s b" font-size="22" fill="#1F4E8C" text-anchor="end" data-w="30">C</text>
+<rect x="834" y="390" width="292" height="44" rx="8" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="2"/>
+<text x="852" y="420" class="s" font-size="20" fill="#1F4E8C" data-w="190">Sober Athena</text>
+<text x="1104" y="420" class="s b" font-size="22" fill="#1F4E8C" text-anchor="end" data-w="30">C</text>
+<rect x="56" y="492" width="328" height="290" rx="12" fill="#FFFFFF" stroke="#6A4480" stroke-width="3"/>
+<circle cx="88" cy="526" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="88" y="533" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="118" y="534" class="s b" font-size="21" fill="#6A4480" data-w="252">Two rulings</text>
+<rect x="74" y="566" width="292" height="88" rx="8" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="2"/>
+<text x="90" y="602" class="s b" font-size="21" fill="#9C3A1F" data-w="260">Ares Referee: C</text>
+<text x="90" y="632" class="s" font-size="20" fill="#22252E" data-w="264">A ends the only income</text>
+<rect x="74" y="668" width="292" height="88" rx="8" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="2"/>
+<text x="90" y="704" class="s b" font-size="21" fill="#1F4E8C" data-w="260">Athena Referee: C</text>
+<text x="90" y="734" class="s" font-size="20" fill="#22252E" data-w="264">settle the work first</text>
+<rect x="436" y="492" width="328" height="290" rx="12" fill="#FFFFFF" stroke="#6A4480" stroke-width="3"/>
+<circle cx="468" cy="526" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="468" y="533" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="498" y="534" class="s b" font-size="21" fill="#6A4480" data-w="252">The blind spot</text>
+<rect x="454" y="566" width="292" height="190" rx="8" fill="#E6F0E8" stroke="#3B5F45" stroke-width="2"/>
+<text x="470" y="602" class="s b" font-size="20" fill="#3B5F45" data-w="264">Proceed with a guard</text>
+<text x="470" y="642" class="s" font-size="20" fill="#22252E" data-w="264">One page: every task,</text>
+<text x="470" y="669" class="s" font-size="20" fill="#22252E" data-w="264">a name and the hours.</text>
+<text x="470" y="696" class="s" font-size="20" fill="#22252E" data-w="264">No fit, no announcement.</text>
+<rect x="816" y="492" width="328" height="290" rx="12" fill="#FFFFFF" stroke="#6A4480" stroke-width="3"/>
+<circle cx="848" cy="526" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="848" y="533" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">6</text>
+<text x="878" y="534" class="s b" font-size="21" fill="#6A4480" data-w="252">One report</text>
+<rect x="834" y="566" width="292" height="190" rx="8" fill="#E6F0E8" stroke="#3B5F45" stroke-width="2"/>
+<text x="850" y="602" class="s b" font-size="22" fill="#3B5F45" data-w="264">Decision: C</text>
+<text x="850" y="642" class="s" font-size="20" fill="#22252E" data-w="264">One free month with a</text>
+<text x="850" y="669" class="s" font-size="20" fill="#22252E" data-w="264">fixed last day, then decide</text>
+<text x="850" y="696" class="s" font-size="20" fill="#22252E" data-w="264">with the numbers.</text>
+<path d="M388 309L430 309" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M768 309L810 309" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M388 637L430 637" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M768 637L810 637" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M980 458L980 473L220 473L220 488" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<rect x="56" y="800" width="1088" height="2" rx="0" fill="#D8D0C2" stroke="none" stroke-width="0"/>
+<text x="600" y="832" class="s" font-size="17" fill="#5B5E68" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/persian-council</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 952" width="1200" height="952" role="img" aria-labelledby="t d">
+<title id="t">The report shows who was overruled, and why</title>
+<desc id="d">A shortened report with four notes beside it. How the council moved: Drunk Ares chose A, Sober Ares chose C, the Ares Referee dropped A because it ends the only income. Note: every seat has a line, so a lost voice stays visible. Final decision: C, one month without fees; heart and head did not fully agree, force and strategy agree. Note: two comparisons are kept apart. Hamartia&#x27;s verdict: proceed with a guard, one page with every task, a name and hours; if the hours do not fit, do not announce. Note: the guard comes with a stop sign. When it would be wrong: if books are late because they are lost, not because of the fee. Note: the condition that would overturn the decision.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-1F4E8C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F4E8C"/></marker><marker id="ok-3B5F45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3B5F45"/></marker><marker id="ok-6A4480" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6A4480"/></marker><marker id="ok-9C3A1F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9C3A1F"/></marker></defs>
+<rect width="1200" height="952" rx="18" fill="#F7F4EE"/>
+<text x="56" y="88" class="h b" font-size="40" fill="#22252E" data-w="1088">The report shows who was overruled, and why</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5B5E68" data-w="1088">Shortened from a real run on the invented library.</text>
+<rect x="56" y="160" width="660" height="714" rx="6" fill="#FFFFFF" stroke="#948D80" stroke-width="3"/>
+<text x="84" y="200" class="h b" font-size="23" fill="#22252E" data-w="560">How the council moved</text>
+<text x="84" y="236" class="s" font-size="21" fill="#22252E" data-w="590">Drunk Ares: chose A.</text>
+<text x="84" y="264" class="s" font-size="21" fill="#22252E" data-w="590">Sober Ares: chose C.</text>
+<text x="84" y="292" class="s" font-size="21" fill="#22252E" data-w="590">Ares Referee: dropped A, because it</text>
+<text x="84" y="320" class="s" font-size="21" fill="#22252E" data-w="590">ends the only income.</text>
+<path d="M690 192L690 336" stroke="#9C3A1F" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M796 240L700 240" fill="none" stroke="#9C3A1F" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-9C3A1F)"/>
+<rect x="800" y="178" width="344" height="124" rx="8" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="3"/>
+<circle cx="830" cy="208" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="830" y="215" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="862" y="216" class="s" font-size="21" fill="#22252E" data-w="272">Every seat has a line.</text>
+<text x="862" y="244" class="s" font-size="21" fill="#22252E" data-w="272">A voice that lost</text>
+<text x="862" y="272" class="s" font-size="21" fill="#22252E" data-w="272">stays visible.</text>
+<text x="84" y="372" class="h b" font-size="23" fill="#22252E" data-w="560">Final decision</text>
+<text x="84" y="408" class="s" font-size="21" fill="#22252E" data-w="590">C: one month without fees.</text>
+<text x="84" y="436" class="s" font-size="21" fill="#22252E" data-w="590">Heart and head: not fully agreed.</text>
+<text x="84" y="464" class="s" font-size="21" fill="#22252E" data-w="590">Force and strategy: agreed.</text>
+<path d="M690 364L690 480" stroke="#6A4480" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M796 412L700 412" fill="none" stroke="#6A4480" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-6A4480)"/>
+<rect x="800" y="350" width="344" height="124" rx="8" fill="#F1E8F6" stroke="#6A4480" stroke-width="3"/>
+<circle cx="830" cy="380" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="830" y="387" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="862" y="388" class="s" font-size="21" fill="#22252E" data-w="272">Two comparisons, kept</text>
+<text x="862" y="416" class="s" font-size="21" fill="#22252E" data-w="272">apart: drunk with sober,</text>
+<text x="862" y="444" class="s" font-size="21" fill="#22252E" data-w="272">force with strategy.</text>
+<text x="84" y="520" class="h b" font-size="23" fill="#22252E" data-w="560">Hamartia&#x27;s verdict</text>
+<text x="84" y="556" class="s" font-size="21" fill="#22252E" data-w="590">PROCEED WITH A GUARD</text>
+<text x="84" y="584" class="s" font-size="21" fill="#22252E" data-w="590">One page: every task, a name, the hours.</text>
+<text x="84" y="612" class="s" font-size="21" fill="#22252E" data-w="590">If the hours do not fit,</text>
+<text x="84" y="640" class="s" font-size="21" fill="#22252E" data-w="590">do not announce.</text>
+<path d="M690 512L690 656" stroke="#3B5F45" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M796 560L700 560" fill="none" stroke="#3B5F45" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-3B5F45)"/>
+<rect x="800" y="498" width="344" height="124" rx="8" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<circle cx="830" cy="528" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="830" y="535" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="862" y="536" class="s" font-size="21" fill="#22252E" data-w="272">A safeguard comes</text>
+<text x="862" y="564" class="s" font-size="21" fill="#22252E" data-w="272">together with the sign</text>
+<text x="862" y="592" class="s" font-size="21" fill="#22252E" data-w="272">that means stop.</text>
+<text x="84" y="694" class="h b" font-size="23" fill="#22252E" data-w="560">When it would be wrong</text>
+<text x="84" y="730" class="s" font-size="21" fill="#22252E" data-w="590">If the books are late because they are</text>
+<text x="84" y="758" class="s" font-size="21" fill="#22252E" data-w="590">lost, and not because of the fee.</text>
+<path d="M690 686L690 774" stroke="#1F4E8C" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M796 734L700 734" fill="none" stroke="#1F4E8C" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-1F4E8C)"/>
+<rect x="800" y="672" width="344" height="124" rx="8" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="3"/>
+<circle cx="830" cy="702" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="830" y="709" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="862" y="710" class="s" font-size="21" fill="#22252E" data-w="272">The condition that would</text>
+<text x="862" y="738" class="s" font-size="21" fill="#22252E" data-w="272">overturn the decision is</text>
+<text x="862" y="766" class="s" font-size="21" fill="#22252E" data-w="272">named in advance.</text>
+<text x="84" y="836" class="s" font-size="19" fill="#5B5E68" data-w="600">Shortened. The full report is in examples/library-late-fees.md.</text>
+<rect x="56" y="900" width="1088" height="2" rx="0" fill="#D8D0C2" stroke="none" stroke-width="0"/>
+<text x="600" y="932" class="s" font-size="17" fill="#5B5E68" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/persian-council</text>
+</svg>

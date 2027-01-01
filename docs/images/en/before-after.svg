@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 742" width="1200" height="742" role="img" aria-labelledby="t d">
+<title id="t">One answer hides what two moods would say</title>
+<desc id="d">Two panels about the same question, whether a small library should scrap its late fees. Left, one answer, invented: fees can put people off, but they also pay for repairs, so a trial could be worth considering. Wish and cost are mixed in one sentence. Right, after the council, from a real run: the wish is A, scrap the fees, said by Drunk Ares. The cost is that A ends the 400 a year for repairs, said by Sober Ares. The blind spot is saying yes before counting the work, said by Hamartia. The decision is C, one free month with a fixed last day.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-5B5E68" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B5E68"/></marker><pattern id="tarali-0" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE9E2"/><rect width="4" height="12" fill="#E9BCAC"/></pattern></defs>
+<rect width="1200" height="742" rx="18" fill="#F7F4EE"/>
+<text x="56" y="88" class="h b" font-size="40" fill="#22252E" data-w="1088">One answer hides what two moods would say</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5B5E68" data-w="1088">Same question: should a small library scrap its late fees? The left side is invented.</text>
+<rect x="56" y="164" width="430" height="500" rx="12" fill="#FFFFFF" stroke="#948D80" stroke-width="3"/>
+<text x="80" y="204" class="s b" font-size="24" fill="#22252E" data-w="380">One answer (invented)</text>
+<rect x="80" y="232" width="382" height="236" rx="10" fill="#E7E1D5" stroke="none" stroke-width="0"/>
+<text x="102" y="272" class="s" font-size="22" fill="#22252E" data-w="340">Late fees can put people off,</text>
+<text x="102" y="301" class="s" font-size="22" fill="#22252E" data-w="340">but they also pay for repairs.</text>
+<text x="102" y="331" class="s" font-size="22" fill="#22252E" data-w="340">A trial could be worth</text>
+<text x="102" y="360" class="s" font-size="22" fill="#22252E" data-w="340">considering, depending on</text>
+<text x="102" y="390" class="s" font-size="22" fill="#22252E" data-w="340">the circumstances.</text>
+<text x="80" y="516" class="s" font-size="21" fill="#5B5E68" data-w="384">Wish and cost share a sentence.</text>
+<text x="80" y="544" class="s" font-size="21" fill="#5B5E68" data-w="384">Nobody can tell which one won.</text>
+<path d="M500 414L546 414" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<rect x="560" y="164" width="584" height="500" rx="12" fill="#FFFFFF" stroke="#3B5F45" stroke-width="4"/>
+<text x="584" y="204" class="s b" font-size="24" fill="#3B5F45" data-w="530">After the council (real run)</text>
+<rect x="584" y="228" width="536" height="92" rx="8" fill="url(#tarali-0)" stroke="#9C3A1F" stroke-width="3"/>
+<rect x="594" y="237" width="516" height="74" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="620" cy="274" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="620" y="281" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="654" y="266" class="s b" font-size="21" fill="#9C3A1F" data-w="200">The wish</text>
+<text x="1100" y="266" class="s" font-size="19" fill="#5B5E68" text-anchor="end" data-w="200">Drunk Ares</text>
+<text x="654" y="298" class="s" font-size="21" fill="#22252E" data-w="446">A: scrap the fees for everyone.</text>
+<rect x="584" y="334" width="536" height="92" rx="8" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="3"/>
+<circle cx="620" cy="380" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="620" y="387" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="654" y="372" class="s b" font-size="21" fill="#9C3A1F" data-w="200">The cost</text>
+<text x="1100" y="372" class="s" font-size="19" fill="#5B5E68" text-anchor="end" data-w="200">Sober Ares</text>
+<text x="654" y="404" class="s" font-size="21" fill="#22252E" data-w="446">A ends the 400 a year for repairs.</text>
+<rect x="584" y="440" width="536" height="92" rx="8" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<circle cx="620" cy="486" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="620" y="493" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="654" y="478" class="s b" font-size="21" fill="#3B5F45" data-w="200">The blind spot</text>
+<text x="1100" y="478" class="s" font-size="19" fill="#5B5E68" text-anchor="end" data-w="200">Hamartia</text>
+<text x="654" y="510" class="s" font-size="21" fill="#22252E" data-w="446">Saying yes before counting the work.</text>
+<rect x="584" y="546" width="536" height="92" rx="8" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<circle cx="620" cy="592" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="620" y="599" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="654" y="584" class="s b" font-size="21" fill="#3B5F45" data-w="200">The decision</text>
+<text x="1100" y="584" class="s" font-size="19" fill="#5B5E68" text-anchor="end" data-w="200">Writer</text>
+<text x="654" y="616" class="s" font-size="21" fill="#22252E" data-w="446">C: one free month, fixed last day.</text>
+<rect x="56" y="690" width="1088" height="2" rx="0" fill="#D8D0C2" stroke="none" stroke-width="0"/>
+<text x="600" y="722" class="s" font-size="17" fill="#5B5E68" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/persian-council</text>
+</svg>

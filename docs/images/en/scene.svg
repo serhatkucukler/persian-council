@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 982" width="1200" height="982" role="img" aria-labelledby="t d">
+<title id="t">One decision, heard at night and in the morning</title>
+<desc id="d">A house with two sides. On the left, force: 1 Drunk Ares sits under an evening lamp and asks what the heart wants, 2 Sober Ares stands in morning sun and counts the strength. On the right, strategy: 3 Drunk Athena under the lamp asks which move opens doors, 4 Sober Athena in the sun asks what the facts support. Below them, 5 the Ares Referee and 6 the Athena Referee each give one ruling. 7 Hamartia holds a mirror and looks for the blind spot. 8 the Synthesis Writer writes one decision.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><pattern id="tarali-0" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE9E2"/><rect width="4" height="12" fill="#E9BCAC"/></pattern><pattern id="tarali-1" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E4EDF8"/><rect width="4" height="12" fill="#AFC7E4"/></pattern></defs>
+<rect width="1200" height="982" rx="18" fill="#F7F4EE"/>
+<text x="56" y="88" class="h b" font-size="40" fill="#22252E" data-w="1088">One decision, heard at night and in the morning</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5B5E68" data-w="1088">A house with two sides and two tables. The four voices do not hear each other.</text>
+<rect x="56" y="160" width="532" height="228" rx="10" fill="url(#tarali-0)" stroke="#9C3A1F" stroke-width="4"/>
+<path d="M127 318L124 375" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M153 318L156 375" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M110 324V262a30 28 0 0 1 60 0V324z" fill="#9C3A1F"/>
+<path d="M164 262L216 266" stroke="#9C3A1F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M116 262L99 306" stroke="#9C3A1F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="140" cy="206" r="27" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="4"/>
+<path d="M113 200a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#9C3A1F"/>
+<circle cx="132" cy="210" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="150" cy="210" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<rect x="184" y="286" width="74" height="8" rx="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<path d="M196 294L196 376" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M246 294L246 376" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="278" y="184" width="292" height="180" rx="8" fill="#FFFFFF" stroke="#9C3A1F" stroke-width="2"/>
+<circle cx="306" cy="214" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="306" y="221" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="336" y="222" class="s b" font-size="23" fill="#9C3A1F" data-w="180">Drunk Ares</text>
+<text x="296" y="266" class="s" font-size="22" fill="#22252E" data-w="260">What would the heart</text>
+<text x="296" y="295" class="s" font-size="22" fill="#22252E" data-w="260">charge at?</text>
+<text x="296" y="344" class="s" font-size="19" fill="#5B5E68" data-w="250">evening, no fear</text>
+<path d="M224 174L224 194" stroke="#22252E" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M204 214L214 194H234L244 214z" fill="#22252E"/>
+<circle cx="224" cy="219" r="9" fill="#E3A21A" stroke="none" stroke-width="0"/>
+<rect x="56" y="400" width="532" height="228" rx="10" fill="#FFFFFF" stroke="#9C3A1F" stroke-width="4"/>
+<path d="M127 558L124 615" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M153 558L156 615" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M110 564V502a30 28 0 0 1 60 0V564z" fill="#9C3A1F"/>
+<path d="M164 502L216 484" stroke="#9C3A1F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M116 502L99 546" stroke="#9C3A1F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="140" cy="446" r="27" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="4"/>
+<path d="M113 440a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#9C3A1F"/>
+<circle cx="132" cy="450" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="150" cy="450" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<rect x="184" y="526" width="74" height="8" rx="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<path d="M196 534L196 616" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M246 534L246 616" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="278" y="424" width="292" height="180" rx="8" fill="#FFFFFF" stroke="#9C3A1F" stroke-width="2"/>
+<circle cx="306" cy="454" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="306" y="461" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="336" y="462" class="s b" font-size="23" fill="#9C3A1F" data-w="180">Sober Ares</text>
+<text x="296" y="506" class="s" font-size="22" fill="#22252E" data-w="260">Is the strength</text>
+<text x="296" y="535" class="s" font-size="22" fill="#22252E" data-w="260">enough?</text>
+<text x="296" y="584" class="s" font-size="19" fill="#5B5E68" data-w="250">morning, counting</text>
+<path d="M224 437L224 429" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M224 475L224 483" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M243 456L251 456" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M205 456L197 456" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M237.3 469.3L242.9 474.9" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M210.7 469.3L205.1 474.9" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M237.3 442.7L242.9 437.1" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M210.7 442.7L205.1 437.1" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="224" cy="456" r="14" fill="#E3A21A" stroke="none" stroke-width="0"/>
+<rect x="612" y="160" width="532" height="228" rx="10" fill="url(#tarali-1)" stroke="#1F4E8C" stroke-width="4"/>
+<path d="M683 318L680 375" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M709 318L712 375" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M666 324V262a30 28 0 0 1 60 0V324z" fill="#1F4E8C"/>
+<path d="M720 262L772 266" stroke="#1F4E8C" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M672 262L655 306" stroke="#1F4E8C" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="696" cy="206" r="27" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="4"/>
+<path d="M669 200a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#1F4E8C"/>
+<circle cx="688" cy="210" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="706" cy="210" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<rect x="740" y="286" width="74" height="8" rx="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<path d="M752 294L752 376" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M802 294L802 376" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="834" y="184" width="292" height="180" rx="8" fill="#FFFFFF" stroke="#1F4E8C" stroke-width="2"/>
+<circle cx="862" cy="214" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="862" y="221" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="892" y="222" class="s b" font-size="23" fill="#1F4E8C" data-w="180">Drunk Athena</text>
+<text x="852" y="266" class="s" font-size="22" fill="#22252E" data-w="260">Which move opens</text>
+<text x="852" y="295" class="s" font-size="22" fill="#22252E" data-w="260">the most doors?</text>
+<text x="852" y="344" class="s" font-size="19" fill="#5B5E68" data-w="250">evening, no fear</text>
+<path d="M780 174L780 194" stroke="#22252E" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M760 214L770 194H790L800 214z" fill="#22252E"/>
+<circle cx="780" cy="219" r="9" fill="#E3A21A" stroke="none" stroke-width="0"/>
+<rect x="612" y="400" width="532" height="228" rx="10" fill="#FFFFFF" stroke="#1F4E8C" stroke-width="4"/>
+<path d="M683 558L680 615" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M709 558L712 615" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M666 564V502a30 28 0 0 1 60 0V564z" fill="#1F4E8C"/>
+<path d="M720 502L772 484" stroke="#1F4E8C" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M672 502L655 546" stroke="#1F4E8C" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="696" cy="446" r="27" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="4"/>
+<path d="M669 440a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#1F4E8C"/>
+<circle cx="688" cy="450" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="706" cy="450" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<rect x="740" y="526" width="74" height="8" rx="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<path d="M752 534L752 616" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M802 534L802 616" stroke="#22252E" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="834" y="424" width="292" height="180" rx="8" fill="#FFFFFF" stroke="#1F4E8C" stroke-width="2"/>
+<circle cx="862" cy="454" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="862" y="461" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="892" y="462" class="s b" font-size="23" fill="#1F4E8C" data-w="180">Sober Athena</text>
+<text x="852" y="506" class="s" font-size="22" fill="#22252E" data-w="260">What do the facts</text>
+<text x="852" y="535" class="s" font-size="22" fill="#22252E" data-w="260">support?</text>
+<text x="852" y="584" class="s" font-size="19" fill="#5B5E68" data-w="250">morning, counting</text>
+<path d="M780 437L780 429" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M780 475L780 483" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M799 456L807 456" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M761 456L753 456" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M793.3 469.3L798.9 474.9" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M766.7 469.3L761.1 474.9" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M793.3 442.7L798.9 437.1" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M766.7 442.7L761.1 437.1" stroke="#E3A21A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="780" cy="456" r="14" fill="#E3A21A" stroke="none" stroke-width="0"/>
+<rect x="56" y="652" width="254" height="258" rx="10" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="3"/>
+<circle cx="84" cy="680" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="84" y="687" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="112" y="687" class="s b" font-size="21" fill="#9C3A1F" data-w="190">Ares Referee</text>
+<path d="M105 842L102 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M131 842L134 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M88 848V786a30 28 0 0 1 60 0V848z" fill="#9C3A1F"/>
+<path d="M142 786L180 772" stroke="#9C3A1F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M94 786L77 830" stroke="#9C3A1F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="118" cy="730" r="27" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="4"/>
+<path d="M91 724a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#9C3A1F"/>
+<circle cx="110" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="128" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="176" y="838" class="s" font-size="18" fill="#22252E" data-w="130">one ruling</text>
+<text x="176" y="862" class="s" font-size="18" fill="#22252E" data-w="130">on force</text>
+<rect x="334" y="652" width="254" height="258" rx="10" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="3"/>
+<circle cx="362" cy="680" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="362" y="687" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">6</text>
+<text x="390" y="687" class="s b" font-size="21" fill="#1F4E8C" data-w="190">Athena Referee</text>
+<path d="M383 842L380 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M409 842L412 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M366 848V786a30 28 0 0 1 60 0V848z" fill="#1F4E8C"/>
+<path d="M420 786L458 772" stroke="#1F4E8C" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M372 786L355 830" stroke="#1F4E8C" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="396" cy="730" r="27" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="4"/>
+<path d="M369 724a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#1F4E8C"/>
+<circle cx="388" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="406" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="454" y="838" class="s" font-size="18" fill="#22252E" data-w="130">one ruling</text>
+<text x="454" y="862" class="s" font-size="18" fill="#22252E" data-w="130">on strategy</text>
+<rect x="612" y="652" width="254" height="258" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<circle cx="640" cy="680" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="640" y="687" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">7</text>
+<text x="668" y="687" class="s b" font-size="21" fill="#3B5F45" data-w="190">Hamartia</text>
+<path d="M661 842L658 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M687 842L690 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M644 848V786a30 28 0 0 1 60 0V848z" fill="#3B5F45"/>
+<path d="M698 786L736 772" stroke="#3B5F45" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M650 786L633 830" stroke="#3B5F45" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="674" cy="730" r="27" fill="#E6F0E8" stroke="#3B5F45" stroke-width="4"/>
+<path d="M647 724a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#3B5F45"/>
+<circle cx="666" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="684" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="732" y="838" class="s" font-size="18" fill="#22252E" data-w="130">what nobody</text>
+<text x="732" y="862" class="s" font-size="18" fill="#22252E" data-w="130">admits</text>
+<rect x="890" y="652" width="254" height="258" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<circle cx="918" cy="680" r="19" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="918" y="687" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">8</text>
+<text x="946" y="687" class="s b" font-size="21" fill="#3B5F45" data-w="190">Writer</text>
+<path d="M939 842L936 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M965 842L968 899" stroke="#22252E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M922 848V786a30 28 0 0 1 60 0V848z" fill="#3B5F45"/>
+<path d="M976 786L1014 772" stroke="#3B5F45" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M928 786L911 830" stroke="#3B5F45" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="952" cy="730" r="27" fill="#E6F0E8" stroke="#3B5F45" stroke-width="4"/>
+<path d="M925 724a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#3B5F45"/>
+<circle cx="944" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<circle cx="962" cy="734" r="3" fill="#22252E" stroke="none" stroke-width="0"/>
+<text x="1010" y="838" class="s" font-size="18" fill="#22252E" data-w="130">one decision,</text>
+<text x="1010" y="862" class="s" font-size="18" fill="#22252E" data-w="130">for the user</text>
+<circle cx="734" cy="760" r="21" fill="#FFFFFF" stroke="#3B5F45" stroke-width="5"/>
+<path d="M730 782L728 800" stroke="#3B5F45" stroke-width="6" stroke-linecap="round" fill="none"/>
+<g transform="rotate(4 1020 771)">
+<rect x="994" y="738" width="52" height="66" rx="5" fill="#FFFFFF" stroke="#3B5F45" stroke-width="3"/>
+<path d="M1004 753L1036 753" stroke="#3B5F45" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1004 764L1025 764" stroke="#3B5F45" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1004 775L1036 775" stroke="#3B5F45" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1004 786L1025 786" stroke="#3B5F45" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<path d="M196 740L196 790" stroke="#22252E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M172 746L220 746" stroke="#22252E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M159 764h26a13 11 0 0 1 -26 0z" fill="#22252E"/>
+<path d="M172 746L172 764" stroke="#22252E" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M207 764h26a13 11 0 0 1 -26 0z" fill="#22252E"/>
+<path d="M220 746L220 764" stroke="#22252E" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M474 740L474 790" stroke="#22252E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M450 746L498 746" stroke="#22252E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M437 764h26a13 11 0 0 1 -26 0z" fill="#22252E"/>
+<path d="M450 746L450 764" stroke="#22252E" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M485 764h26a13 11 0 0 1 -26 0z" fill="#22252E"/>
+<path d="M498 746L498 764" stroke="#22252E" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="56" y="930" width="1088" height="2" rx="0" fill="#D8D0C2" stroke="none" stroke-width="0"/>
+<text x="600" y="962" class="s" font-size="17" fill="#5B5E68" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/persian-council</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 882" width="1200" height="882" role="img" aria-labelledby="t d">
+<title id="t">Each seat gets only the papers on its row</title>
+<desc id="d">A table of eight seats and the papers each one reads. Round 1: Drunk Ares, Sober Ares and Drunk Athena read the brief only; Sober Athena reads the brief and the notes. Round 2: the Ares Referee reads the brief and both Ares answers; the Athena Referee reads the brief, the notes and both Athena answers. Round 3: Hamartia reads the brief, the notes and both rulings. Round 4: the Synthesis Writer reads the brief, all four voices, both rulings and Hamartia, but not the notes.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs></defs>
+<rect width="1200" height="882" rx="18" fill="#F7F4EE"/>
+<text x="56" y="88" class="h b" font-size="40" fill="#22252E" data-w="1088">Each seat gets only the papers on its row</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5B5E68" data-w="1088">A filled dot means the seat reads that paper. An empty ring means it does not.</text>
+<text x="404" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">the</text>
+<text x="404" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">brief</text>
+<text x="490" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">the</text>
+<text x="490" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">notes</text>
+<text x="576" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Drunk</text>
+<text x="576" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Ares</text>
+<text x="662" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Sober</text>
+<text x="662" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Ares</text>
+<text x="748" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Drunk</text>
+<text x="748" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Athena</text>
+<text x="834" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Sober</text>
+<text x="834" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Athena</text>
+<text x="920" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Ares</text>
+<text x="920" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">ruling</text>
+<text x="1006" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Athena</text>
+<text x="1006" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">ruling</text>
+<text x="1092" y="182" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">Ham-</text>
+<text x="1092" y="207" class="s b" font-size="19" fill="#22252E" text-anchor="middle" data-w="84">artia</text>
+<rect x="56" y="226" width="1088" height="58" rx="8" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="2"/>
+<text x="74" y="263" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 1</text>
+<text x="160" y="263" class="s b" font-size="20" fill="#9C3A1F" data-w="200">Drunk Ares</text>
+<circle cx="404" cy="255" r="13" fill="#9C3A1F" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="576" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="662" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="748" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="834" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="920" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1006" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1092" cy="255" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<rect x="56" y="292" width="1088" height="58" rx="8" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="2"/>
+<text x="74" y="329" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 1</text>
+<text x="160" y="329" class="s b" font-size="20" fill="#9C3A1F" data-w="200">Sober Ares</text>
+<circle cx="404" cy="321" r="13" fill="#9C3A1F" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="576" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="662" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="748" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="834" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="920" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1006" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1092" cy="321" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<rect x="56" y="358" width="1088" height="58" rx="8" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="2"/>
+<text x="74" y="395" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 1</text>
+<text x="160" y="395" class="s b" font-size="20" fill="#1F4E8C" data-w="200">Drunk Athena</text>
+<circle cx="404" cy="387" r="13" fill="#1F4E8C" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="576" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="662" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="748" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="834" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="920" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1006" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1092" cy="387" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<rect x="56" y="424" width="1088" height="58" rx="8" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="2"/>
+<text x="74" y="461" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 1</text>
+<text x="160" y="461" class="s b" font-size="20" fill="#1F4E8C" data-w="200">Sober Athena</text>
+<circle cx="404" cy="453" r="13" fill="#1F4E8C" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="453" r="13" fill="#1F4E8C" stroke="none" stroke-width="0"/>
+<circle cx="576" cy="453" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="662" cy="453" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="748" cy="453" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="834" cy="453" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="920" cy="453" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1006" cy="453" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1092" cy="453" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<rect x="56" y="504" width="1088" height="58" rx="8" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="2"/>
+<text x="74" y="541" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 2</text>
+<text x="160" y="541" class="s b" font-size="20" fill="#9C3A1F" data-w="200">Ares Referee</text>
+<circle cx="404" cy="533" r="13" fill="#9C3A1F" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="533" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="576" cy="533" r="13" fill="#9C3A1F" stroke="none" stroke-width="0"/>
+<circle cx="662" cy="533" r="13" fill="#9C3A1F" stroke="none" stroke-width="0"/>
+<circle cx="748" cy="533" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="834" cy="533" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="920" cy="533" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1006" cy="533" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1092" cy="533" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<rect x="56" y="570" width="1088" height="58" rx="8" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="2"/>
+<text x="74" y="607" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 2</text>
+<text x="160" y="607" class="s b" font-size="20" fill="#1F4E8C" data-w="200">Athena Referee</text>
+<circle cx="404" cy="599" r="13" fill="#1F4E8C" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="599" r="13" fill="#1F4E8C" stroke="none" stroke-width="0"/>
+<circle cx="576" cy="599" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="662" cy="599" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="748" cy="599" r="13" fill="#1F4E8C" stroke="none" stroke-width="0"/>
+<circle cx="834" cy="599" r="13" fill="#1F4E8C" stroke="none" stroke-width="0"/>
+<circle cx="920" cy="599" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1006" cy="599" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="1092" cy="599" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<rect x="56" y="650" width="1088" height="58" rx="8" fill="#E6F0E8" stroke="#3B5F45" stroke-width="2"/>
+<text x="74" y="687" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 3</text>
+<text x="160" y="687" class="s b" font-size="20" fill="#3B5F45" data-w="200">Hamartia</text>
+<circle cx="404" cy="679" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="679" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="576" cy="679" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="662" cy="679" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="748" cy="679" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="834" cy="679" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="920" cy="679" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="1006" cy="679" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="1092" cy="679" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<rect x="56" y="730" width="1088" height="58" rx="8" fill="#E6F0E8" stroke="#3B5F45" stroke-width="2"/>
+<text x="74" y="767" class="s" font-size="19" fill="#5B5E68" data-w="80">Round 4</text>
+<text x="160" y="767" class="s b" font-size="20" fill="#3B5F45" data-w="200">Synthesis Writer</text>
+<circle cx="404" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="490" cy="759" r="9" fill="none" stroke="#948D80" stroke-width="2"/>
+<circle cx="576" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="662" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="748" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="834" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="920" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="1006" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<circle cx="1092" cy="759" r="13" fill="#3B5F45" stroke="none" stroke-width="0"/>
+<rect x="56" y="830" width="1088" height="2" rx="0" fill="#D8D0C2" stroke="none" stroke-width="0"/>
+<text x="600" y="862" class="s" font-size="17" fill="#5B5E68" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/persian-council</text>
+</svg>

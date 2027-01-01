@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1742" width="1200" height="1742" role="img" aria-labelledby="t d">
+<title id="t">Every path through the council, and where it ends</title>
+<desc id="d">Flow chart. The user types the command and a decision. Question: is it about hurting someone? Yes: no council meets, the model helps directly. No: is something missing that changes the result? Yes: the model asks in one message and waits; what stays open is written as not known. Then: did the user give notes? Yes: goals and weak spots go on the notes paper. No: the paper says no notes given. The model writes the brief. Round 1, four voices together. Round 2, two referees together. Round 3, Hamartia. Round 4, the Synthesis Writer. In every round: a seat that returns nothing is started once more; if it fails again, the run stops and names the missing seat. The report is shown unchanged in the chat; without notes, one line says so. Does the user want to keep it? No: nothing is saved. Yes: the model asks where.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-5B5E68" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B5E68"/></marker></defs>
+<rect width="1200" height="1742" rx="18" fill="#F7F4EE"/>
+<text x="56" y="88" class="h b" font-size="40" fill="#22252E" data-w="1088">Every path through the council, and where it ends</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5B5E68" data-w="1088">The middle column is the normal path. The side boxes are the exceptions.</text>
+<rect x="380" y="160" width="440" height="70" rx="10" fill="#F1E8F6" stroke="#6A4480" stroke-width="3"/>
+<text x="600" y="189" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="420">The user types /persian-council</text>
+<text x="600" y="216" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="420">and a decision</text>
+<path d="M600 230L600 262" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M380.0 306.0L414.0 264H786.0L820.0 306.0L786.0 348H414.0z" fill="#FFFFFF" stroke="#22252E" stroke-width="3"/>
+<text x="600" y="313" class="s b" font-size="20" fill="#22252E" text-anchor="middle" data-w="364">Is it about hurting someone?</text>
+<path d="M820 306L876 306" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="846" y="296" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">yes</text>
+<rect x="880" y="262" width="264" height="88" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="1012" y="300" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">No council.</text>
+<text x="1012" y="327" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">The model just helps.</text>
+<path d="M600 348L600 390" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="628" y="376" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">no</text>
+<path d="M380.0 434.0L414.0 392H786.0L820.0 434.0L786.0 476H414.0z" fill="#FFFFFF" stroke="#22252E" stroke-width="3"/>
+<text x="600" y="428" class="s b" font-size="20" fill="#22252E" text-anchor="middle" data-w="364">Is something missing that</text>
+<text x="600" y="455" class="s b" font-size="20" fill="#22252E" text-anchor="middle" data-w="364">changes the result?</text>
+<path d="M820 434L876 434" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="846" y="424" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">yes</text>
+<rect x="880" y="384" width="264" height="100" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="1012" y="414" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">Ask once, then wait.</text>
+<text x="1012" y="441" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">What stays open is</text>
+<text x="1012" y="468" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">written as not known.</text>
+<path d="M1012 484L1012 500L606 500" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M600 476L600 518" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="572" y="498" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">no</text>
+<path d="M380.0 562.0L414.0 520H786.0L820.0 562.0L786.0 604H414.0z" fill="#FFFFFF" stroke="#22252E" stroke-width="3"/>
+<text x="600" y="569" class="s b" font-size="20" fill="#22252E" text-anchor="middle" data-w="364">Did the user give notes?</text>
+<path d="M380 562L324 562" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="354" y="552" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">no</text>
+<rect x="56" y="518" width="264" height="88" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="188" y="556" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">The notes paper says:</text>
+<text x="188" y="583" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">none given.</text>
+<path d="M820 562L876 562" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="846" y="552" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">yes</text>
+<rect x="880" y="518" width="264" height="88" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="1012" y="556" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">Goals, weak spots go</text>
+<text x="1012" y="583" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">on the notes paper.</text>
+<path d="M188 606L188 668L374 668" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M1012 606L1012 668L826 668" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<rect x="380" y="634" width="440" height="68" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="600" y="675" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="420">The model writes the brief</text>
+<rect x="56" y="738" width="1088" height="520" rx="14" fill="#FFFFFF" stroke="#948D80" stroke-width="3"/>
+<path d="M600 702L600 776" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="80" y="764" class="s b" font-size="20" fill="#5B5E68" data-w="300">Round 1, together</text>
+<rect x="68" y="796" width="240" height="62" rx="10" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="3"/>
+<text x="188" y="834" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="220">Drunk Ares</text>
+<rect x="342" y="796" width="240" height="62" rx="10" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="3"/>
+<text x="462" y="834" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="220">Sober Ares</text>
+<rect x="618" y="796" width="240" height="62" rx="10" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="3"/>
+<text x="738" y="834" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="220">Drunk Athena</text>
+<rect x="892" y="796" width="240" height="62" rx="10" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="3"/>
+<text x="1012" y="834" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="220">Sober Athena</text>
+<path d="M188 778L1012 778" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M188 778L188 796" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M462 778L462 796" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M738 778L738 796" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M1012 778L1012 796" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="80" y="904" class="s b" font-size="20" fill="#5B5E68" data-w="220">Round 2, together</text>
+<path d="M188 858L188 876" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M462 858L462 876" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M188 876L462 876" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M325 876L325 916" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<rect x="175" y="918" width="300" height="62" rx="10" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="3"/>
+<text x="325" y="956" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="280">Ares Referee</text>
+<path d="M325 980L325 1049L444 1049" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M738 858L738 876" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M1012 858L1012 876" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M738 876L1012 876" stroke="#5B5E68" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M875 876L875 916" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<rect x="725" y="918" width="300" height="62" rx="10" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="3"/>
+<text x="875" y="956" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="280">Athena Referee</text>
+<path d="M875 980L875 1049L756 1049" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="80" y="1054" class="s b" font-size="20" fill="#5B5E68" data-w="200">Round 3</text>
+<rect x="450" y="1018" width="300" height="62" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="600" y="1056" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="280">Hamartia</text>
+<path d="M600 1080L600 1136" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="80" y="1174" class="s b" font-size="20" fill="#5B5E68" data-w="200">Round 4</text>
+<rect x="450" y="1138" width="300" height="62" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="600" y="1176" class="s" font-size="21" fill="#22252E" text-anchor="middle" data-w="280">Synthesis Writer</text>
+<text x="80" y="1216" class="s" font-size="20" fill="#22252E" data-w="480">Every round: a seat that returns</text>
+<text x="80" y="1243" class="s" font-size="20" fill="#22252E" data-w="480">nothing is started once more.</text>
+<path d="M1012 1258L1012 1306" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="998" y="1292" class="s b" font-size="18" fill="#5B5E68" text-anchor="end" data-w="110">fails twice</text>
+<rect x="880" y="1308" width="264" height="88" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="1012" y="1346" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">The run stops, names</text>
+<text x="1012" y="1373" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">the missing seat.</text>
+<path d="M600 1200L600 1318" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<rect x="380" y="1320" width="440" height="92" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="600" y="1360" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="420">The report is shown unchanged.</text>
+<text x="600" y="1387" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="420">Without notes, one line says so.</text>
+<path d="M600 1412L600 1452" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<path d="M380.0 1496.0L414.0 1454H786.0L820.0 1496.0L786.0 1538H414.0z" fill="#FFFFFF" stroke="#22252E" stroke-width="3"/>
+<text x="600" y="1503" class="s b" font-size="20" fill="#22252E" text-anchor="middle" data-w="364">Does the user want to keep it?</text>
+<path d="M380 1496L324 1496" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="354" y="1486" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">no</text>
+<rect x="56" y="1452" width="264" height="88" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="188" y="1490" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">Nothing is saved.</text>
+<text x="188" y="1517" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">It stays in the chat.</text>
+<path d="M820 1496L876 1496" fill="none" stroke="#5B5E68" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-5B5E68)"/>
+<text x="846" y="1486" class="s b" font-size="18" fill="#5B5E68" text-anchor="middle" data-w="44">yes</text>
+<rect x="880" y="1452" width="264" height="88" rx="10" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="1012" y="1490" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">The model asks where</text>
+<text x="1012" y="1517" class="s" font-size="20" fill="#22252E" text-anchor="middle" data-w="244">to write the file.</text>
+<rect x="56" y="1622" width="28" height="28" rx="5" fill="#F1E8F6" stroke="#6A4480" stroke-width="3"/>
+<text x="96" y="1643" class="s" font-size="19" fill="#22252E" data-w="290">the user</text>
+<rect x="236" y="1622" width="28" height="28" rx="5" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="276" y="1643" class="s" font-size="19" fill="#22252E" data-w="290">the model, or a neutral seat</text>
+<rect x="600" y="1622" width="28" height="28" rx="5" fill="#FBE9E2" stroke="#9C3A1F" stroke-width="3"/>
+<text x="640" y="1643" class="s" font-size="19" fill="#22252E" data-w="290">force</text>
+<rect x="760" y="1622" width="28" height="28" rx="5" fill="#E4EDF8" stroke="#1F4E8C" stroke-width="3"/>
+<text x="800" y="1643" class="s" font-size="19" fill="#22252E" data-w="290">strategy</text>
+<rect x="56" y="1690" width="1088" height="2" rx="0" fill="#D8D0C2" stroke="none" stroke-width="0"/>
+<text x="600" y="1722" class="s" font-size="17" fill="#5B5E68" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/persian-council</text>
+</svg>
