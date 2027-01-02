@@ -33,13 +33,13 @@ Collect five things from the request and the conversation:
 
 If a missing item would change the result, ask for it in one message and wait. Do not ask about what is already known. Do not invent an answer; an item that stays open is written into the brief as "not known".
 
-**Personal notes are optional.** They tell the council about the user's goals and about a weakness the user already knows in themselves. Use them only if the user gave them, either in the request or as a file or folder named there. Do not go looking for them. If questions are being asked anyway, one line may mention that notes can be added.
+**Personal notes are optional.** They tell the council about the user's goals and about a weakness the user already knows in themselves. Use them only if the user gave them, either in the request or as a file or folder named there. Do not go looking for them. If the user names a folder, list it first. Skip hidden files and files that hold settings, keys or passwords. If more than five files are left, ask which ones to read. If questions are being asked anyway, one line may mention that notes can be added.
 
 ## Step 2: Write the two papers
 
 **The brief**, 5 to 7 lines: the decision, the options with their letters, the facts, the limits, what good looks like, what must not happen.
 
-**The notes**, at most 8 lines, under two headings: `Goals` and `Known weak spots`. Only what bears on this decision. Without notes, the paper says `No personal notes given.`
+**The notes**, at most 8 lines, under two headings: `Goals` and `Known weak spots`. Only what bears on this decision. Nothing from the notes goes into the brief, because every seat reads the brief. Without notes, the paper says `No personal notes given.`
 
 ## Step 3: Seat the council
 

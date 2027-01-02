@@ -2,21 +2,35 @@
 
 ## Introduction
 
-In his Histories, Herodotus describes how the Persians settled weighty matters. They talked them over while drinking, looked at the result again the next day, sober, and acted only if it pleased them both times. I started from that custom and thought that a brainstorming tool built the same way could open up different points of view. So this Claude Code skill takes one decision to a council of eight subagents. Ares, the god of brute force, and Athena, the goddess of strategy, each speak once drunk and once sober. Two referees weigh what they said. Then comes Hamartia, a word from Aristotle's Poetics: the error that brings down an otherwise decent hero. Here it is the seat that asks which weakness of the decider may be steering the decision. At the end, a neutral writer returns one decision with its reasons.
+In his Histories, Herodotus describes how the Persians settled weighty matters. They talked them over while drinking, looked at the result again the next day, sober, and acted only if it pleased them both times. I started from that custom. I thought that a brainstorming tool built the same way could open up different points of view. So this Claude Code skill takes one decision to a council of eight subagents and returns one decision with its reasons.
 
 | What does this repo do? | What is brilliant about it? | Why might it not work for the user? |
 |---|---|---|
 | Tests one decision in two moods: drunk and sober | Four voices start blind to each other, because the first speaker bends the rest | Too heavy for small questions: one run starts eight subagents |
 | Returns one final decision, not a list of opinions | A referee must say why the losing voice lost, so the wish stays visible | All eight seats are the same model, so a shared mistake can pass |
-| Checks the decider's blind spot and adds a safeguard if one is needed | Runs without scripts, pre-approved tools or saved files | Tried with two invented decisions, never measured against a plain answer |
+| Checks the decider's blind spot and adds a safeguard if one is needed | Runs without scripts, pre-approved tools or saved files | Tried with three invented decisions, never measured against a plain answer |
 
 **System requirements:** Claude Code with subagents · tried with version 2.1.358 and Claude Opus 5.6 on macOS · Windows, Linux and other models were not tried
+
+## Why Ares and Athena
+
+Both are gods of war, but they look at war from different sides. Ares is brute force: anger, courage, the direct attack. Athena is strategy: she asks when, where and for what a war is worth fighting. In Homer's Iliad they face each other, and Athena wins. In this council nobody has won beforehand, and both are heard.
+
+[Install](#install) · [Why two moods](#why-two-moods) · [The rule](#the-rule) · [One decision, start to end](#one-decision-start-to-end) · [The seats](#the-seats-one-by-one) · [Own notes](#feeding-the-council-own-notes) · [Limits](#known-limits) · [Contribute](#contribute)
+
+## Which decisions it is for
+
+Mostly those that resemble going to war or staying out of it: they take real strength, they are hard to undo, and they can be asked as "go in, wait or pull back". Leaving a job, escalating a dispute or starting a large project are examples. War is only a picture here. For small choices that are easy to undo, the council is too heavy.
+
+## How it works
+
+Ares and Athena each speak once drunk and once sober, as separate subagents of Claude Code. Two referees weigh what they said.
+
+Then comes Hamartia, a word from Aristotle's Poetics: the error that brings down an otherwise decent hero. Here it is the seat that asks which weakness of the decider may be steering the decision. At the end, a neutral writer returns one decision with its reasons.
 
 ## What the council looks like
 
 **persian-council** is one skill file that seats eight roles around one decision.
-
-[Install](#install) · [Why two moods](#why-two-moods) · [The rule](#the-rule) · [One decision, start to end](#one-decision-start-to-end) · [The seats](#the-seats-one-by-one) · [Own notes](#feeding-the-council-own-notes) · [Limits](#known-limits) · [Contribute](#contribute)
 
 ![A house with two sides. On the left, force: 1 Drunk Ares sits under an evening lamp and asks what the heart wants, 2 Sober Ares stands in morning sun and counts the strength. On the right, strategy: 3 Drunk Athena under the lamp asks which move opens doors, 4 Sober Athena in the sun asks what the facts support. Below them, 5 the Ares Referee and 6 the Athena Referee each give one ruling. 7 Hamartia holds a mirror and looks for the blind spot. 8 the Synthesis Writer writes one decision.](docs/images/en/scene.svg)
 
@@ -209,12 +223,12 @@ Notes are optional. They hold two things: goals, and a weak spot the user alread
 
 ```text
 /persian-council Should our reading group move to Sundays?
-Our goals: more new members. Known weak spot: we avoid telling people no.
+Our goals: more new members. Known weak spot: we leave decisions to the last day.
 ```
 
-The skill is told not to search for notes. It shortens them to at most 8 lines and hands them to three seats: Sober Athena, the Athena Referee and Hamartia. Parts of them can show up in the report.
+The skill is told not to search for notes. In a named folder it is told to skip hidden files and files with settings, keys or passwords, and to ask when more than five files are left. It shortens them to at most 8 lines and hands them to three seats: Sober Athena, the Athena Referee and Hamartia. It is told to keep them out of the brief, which every seat reads. Parts of them can show up in the report.
 
-Any notes work, for example a page from a personal journal. What goes in is sent to the model like the rest of the conversation.
+Any notes work, for example a page from a personal journal. Every file it reads is sent to the model in full, like the rest of the conversation.
 
 ## What it does
 
@@ -249,7 +263,7 @@ Heart and head: they did not fully agree.
 Force and strategy: they agree, because both referees ruled for C.
 ```
 
-Claude can also start the skill when the user asks for the Persian council in plain words.
+Claude can also start the skill by itself: when the user asks for the Persian council in plain words, or wants a decision tested by opposite moods. One run starts eight subagents, so it costs more than a normal answer.
 
 ## Rules the AI model follows
 
@@ -267,7 +281,7 @@ These are instructions to a model. No code enforces them.
 - **Pre-approved tools:** none. Claude Code asks wherever its own settings say so.
 - **Reads:** the request, the conversation, and a notes file or folder if the user names one.
 - **Writes:** nothing, unless the user asks to keep the report.
-- **Network:** the skill makes no network calls of its own. Claude Code sends the conversation and the eight prompts to Anthropic.
+- **Network:** the skill makes no network calls of its own. Claude Code sends the conversation and the eight prompts to Anthropic, or to the model provider set up in Claude Code.
 - **Leaves behind:** the usual Claude Code session records.
 
 The seats are told to use no tools. That is an instruction, not a lock.
@@ -286,8 +300,8 @@ The cloned folder can be deleted as well. No settings, hooks or backups were add
 - **One model plays every seat.** The voices differ in role, not in knowledge.
 - **The seats are apart from each other, not from the setup.** By default Claude Code also loads the user's `CLAUDE.md` files into such subagents.
 - **Results vary.** Two runs of the library example both chose C, yet the steps they proposed differed.
-- **Not tried:** notes from a file, referees who disagree, a seat that fails, a decision about harm, the question round.
-- **Cost.** Five trial runs took 141 to 178 seconds, at 1.25 to 1.55 US dollars each as reported by Claude Code.
+- **Not tried:** referees who disagree, a seat that fails, a decision about harm, a run that goes on after its question is answered.
+- **Cost.** Six trial runs took 141 to 178 seconds, at 1.25 to 1.55 US dollars each as reported by Claude Code.
 
 **Tests.** Six tests check the skill file: who sits in the council, who receives which paper, and that nothing is pre-approved. They do not test how a model follows the instructions.
 
@@ -317,6 +331,6 @@ By opening a pull request, the contributor confirms that the work is their own o
 
 © 2027 [serhatkucukler](https://www.linkedin.com/in/serhatkucukler/) · [CC BY 4.0](LICENSE)
 
-The custom comes from [Herodotus, Histories 1.133](https://www.gutenberg.org/files/2707/2707-h/2707-h.htm), the word hamartia from [Aristotle, Poetics 13](https://www.gutenberg.org/files/1974/1974-h/1974-h.htm). Both are retold, not quoted. The repository contains no third-party code. Claude drew the images.
+The custom comes from [Herodotus, Histories 1.133](https://www.gutenberg.org/files/2707/2707-h/2707-h.htm), the word hamartia from [Aristotle, Poetics 13](https://www.gutenberg.org/files/1974/1974-h/1974-h.htm). Ares and Athena fight each other in Homer's Iliad, [book 5](https://classics.mit.edu/Homer/iliad.5.v.html) and [book 21](https://classics.mit.edu/Homer/iliad.21.xxi.html). All of it is retold, not quoted. The repository contains no third-party code. Claude drew the images.
 
 This README is also available [in Turkish](README.tr.md).

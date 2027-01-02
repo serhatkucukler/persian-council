@@ -2,25 +2,39 @@
 
 ## Giriş
 
-Herodot, Tarih adlı kitabında Perslerin önemli işlere nasıl karar verdiğini anlatır. Kararı içki sofrasında konuşur, ertesi gün ayık kafayla yeniden ele alır, ancak ikisinde de hoşlarına gittiyse uygularlardı. Ben bu gelenekten yola çıktım ve aynı biçimde kurulan bir beyin fırtınası aracının farklı bakış açıları açabileceğini düşündüm. Bu Claude Code skill'i bu yüzden tek bir kararı sekiz alt ajanlı bir meclise götürür. Kaba kuvvetin tanrısı Ares ile stratejinin tanrıçası Athena birer kez sarhoş, birer kez ayık konuşur. İki hakem söylenenleri tartar. Sonra Hamartia gelir. Bu söz Aristoteles'in Poetika'sındandır: aslında kötü olmayan bir kahramanı düşüren hata. Burada, karar verenin hangi zayıf yanının kararı yönlendirdiğini soran koltuktur. Sonunda tarafsız bir yazar gerekçesiyle tek karar verir.
+Herodot, Tarih adlı kitabında Perslerin önemli işlere nasıl karar verdiğini anlatır. Kararı içki sofrasında konuşur, ertesi gün ayık kafayla yeniden ele alır, ancak ikisinde de hoşlarına gittiyse uygularlardı. Ben bu gelenekten yola çıktım. Aynı biçimde kurulan bir beyin fırtınası aracının farklı bakış açıları açabileceğini düşündüm. Bu Claude Code skill'i bu yüzden tek bir kararı sekiz alt ajanlı bir meclise götürür ve gerekçesiyle tek karar verir.
 
 | Bu repo ne işe yarar? | Parlak yanı ne? | Kullanıcının işine neden yaramayabilir? |
 |---|---|---|
 | Bir kararı iki ruh hâlinde sınar: sarhoş ve ayık | Dört ses birbirini duymadan başlar, çünkü ilk konuşan ötekileri etkiler | Küçük sorulara ağır gelir: bir koşu sekiz alt ajan başlatır |
 | Görüş listesi değil, tek bir son karar verir | Hakem kaybeden sesin neden kaybettiğini yazar, böylece istek görünür kalır | Sekiz koltuk da aynı modeldir, ortak bir hata gözden kaçabilir |
-| Karar verenin kör noktasına bakar, gerekirse bir önlem ekler | Betik, ön izin ve kayıtlı dosya olmadan çalışır | İki uydurma kararla denendi, düz bir cevapla karşılaştırılıp ölçülmedi |
+| Karar verenin kör noktasına bakar, gerekirse bir önlem ekler | Betik, ön izin ve kayıtlı dosya olmadan çalışır | Üç uydurma kararla denendi, düz bir cevapla karşılaştırılıp ölçülmedi |
 
 **Sistem gereksinimleri:** alt ajan açabilen Claude Code · 2.1.358 sürümü ve Claude Opus 5.6 ile macOS'ta denendi · Windows, Linux ve başka modeller denenmedi
+
+## Neden Ares ve Athena
+
+İkisi de savaş tanrısıdır ama savaşa başka yerden bakarlar. Ares kaba kuvvettir: öfke, cesaret, doğrudan saldırı. Athena stratejidir: ne zaman, nereden ve ne uğruna savaşılacağını sorar. Homeros'un İlyada'sında karşı karşıya gelirler ve Athena kazanır. Bu mecliste ise baştan kazanan yoktur, ikisi de dinlenir.
+
+[Kurulum](#kurulum) · [Neden iki ruh hâli](#neden-iki-ruh-hâli) · [Ana kural](#ana-kural) · [Baştan sona bir karar](#baştan-sona-bir-karar) · [Koltuklar](#koltuklar-tek-tek) · [Kendi notları](#meclisi-kendi-notlarıyla-beslemek) · [Sınırlar](#bilinen-sınırlar) · [Katkı](#katkı)
+
+## Hangi kararlar için
+
+En çok, bir savaşa girip girmemeye benzeyen kararlar için: güç isteyen, geri dönmesi zor olan ve "gir, bekle ya da çekil" diye sorulabilen kararlar. Bir işten ayrılmak, bir anlaşmazlığı büyütmek ya da büyük bir projeye başlamak gibi. Savaş burada benzetmedir. Küçük ve kolay geri alınan seçimler için meclis fazla ağırdır.
+
+## Nasıl işler
+
+Ares ile Athena birer kez sarhoş, birer kez ayık konuşur; her biri Claude Code'un ayrı bir alt ajanıdır. İki hakem söylenenleri tartar.
+
+Sonra Hamartia gelir. Bu kavram Aristoteles'in Poetika'sındandır: aslında kötü olmayan bir kahramanı düşüren hata. Burada, karar verenin hangi zayıf yanının kararı yönlendirdiğini soran koltuktur. Sonunda tarafsız bir yazar gerekçesiyle tek karar verir.
 
 ## Meclis neye benziyor
 
 **persian-council**, yani Pers Meclisi, bir kararın çevresine sekiz rol oturtan tek bir skill dosyasıdır.
 
-[Kurulum](#kurulum) · [Neden iki ruh hâli](#neden-iki-ruh-hâli) · [Ana kural](#ana-kural) · [Baştan sona bir karar](#baştan-sona-bir-karar) · [Koltuklar](#koltuklar-tek-tek) · [Kendi notları](#meclisi-kendi-notlarıyla-beslemek) · [Sınırlar](#bilinen-sınırlar) · [Katkı](#katkı)
-
 ![İki yanı olan bir ev. Solda güç: 1 Sarhoş Ares akşam lambasının altında kalbin ne istediğini sorar, 2 Ayık Ares sabah güneşinde gücü sayar. Sağda strateji: 3 Sarhoş Athena lambanın altında hangi hamlenin kapı açtığını sorar, 4 Ayık Athena güneşte olguların neyi desteklediğini sorar. Aşağıda 5 Ares Hakemi ve 6 Athena Hakemi birer hüküm verir. 7 Hamartia ayna tutar ve kör noktayı arar. 8 Sentez Yazarı tek kararı yazar.](docs/images/en/scene.svg)
 
-*Resim: aynı karar dört kez dinlenir, iki kez hükme bağlanır, bir kez sınanır, bir kez yazılır.*
+*Resim: aynı karar dört kez dinlenir, iki kez hükme bağlanır, bir kez sınanır, bir kez yazılır. Bu sayfadaki resimlerin yazıları İngilizcedir.*
 
 1. **Sarhoş Ares** kalbin ne istediğini söyler.
 2. **Ayık Ares** gücün yetip yetmediğini hesaplar.
@@ -209,12 +223,12 @@ Not isteğe bağlıdır. İçinde iki şey olur: hedefler ve kullanıcının bil
 
 ```text
 /persian-council Okuma grubumuz pazara taşınsın mı?
-Hedefimiz: daha çok yeni üye. Bilinen zayıf yan: insanlara hayır demekten kaçınıyoruz.
+Hedefimiz: daha çok yeni üye. Bilinen zayıf yan: kararları son güne bırakıyoruz.
 ```
 
-Skill'e not aramaması söylenir. Verilen notu en çok 8 satıra indirir ve üç koltuğa verir: Ayık Athena, Athena Hakemi ve Hamartia. Notun bazı parçaları raporda görünebilir.
+Skill'e not aramaması söylenir. Gösterilen klasörde gizli dosyaları ve ayar, anahtar ya da parola dosyalarını atlaması, geriye beşten çok dosya kalırsa hangilerini okuyacağını sorması istenir. Verilen notu en çok 8 satıra indirir ve üç koltuğa verir: Ayık Athena, Athena Hakemi ve Hamartia. Notu, her koltuğun okuduğu brifinge yazmaması söylenir. Notun bazı parçaları raporda görünebilir.
 
-Her türlü not olur, örneğin kişisel bir defterden bir sayfa. Yazılan not, konuşmanın geri kalanı gibi modele gönderilir.
+Her türlü not olur, örneğin kişisel bir defterden bir sayfa. Okunan her dosya, konuşmanın geri kalanı gibi tam hâliyle modele gönderilir.
 
 ## Ne yapar
 
@@ -249,7 +263,7 @@ Heart and head: they did not fully agree.
 Force and strategy: they agree, because both referees ruled for C.
 ```
 
-Kullanıcı Pers meclisini düz sözle isterse Claude skill'i kendisi de başlatabilir.
+Claude skill'i kendisi de başlatabilir: kullanıcı Pers meclisini düz sözle isterse ya da kararını zıt ruh hâlleriyle sınamak isterse. Bir koşu sekiz alt ajan başlatır, bu yüzden olağan bir cevaptan pahalıdır.
 
 ## Yapay zekâ modelinin uyduğu kurallar
 
@@ -267,7 +281,7 @@ Bunlar modele verilen talimatlardır. Kodla zorlanmaz.
 - **Ön izinli araç:** yok. Claude Code kendi ayarları neyi gerektiriyorsa onu sorar.
 - **Okuduğu:** istek, konuşma ve kullanıcı gösterdiyse bir not dosyası ya da klasörü.
 - **Yazdığı:** kullanıcı raporu saklamak istemedikçe hiçbir şey.
-- **Ağ:** skill kendi başına ağ çağrısı yapmaz. Claude Code konuşmayı ve sekiz istemi Anthropic'e gönderir.
+- **Ağ:** skill kendi başına ağ çağrısı yapmaz. Claude Code konuşmayı ve sekiz istemi Anthropic'e ya da Claude Code'da ayarlı model sağlayıcısına gönderir.
 - **Geride kalan:** Claude Code'un olağan oturum kayıtları.
 
 Koltuklara araç kullanmamaları söylenir. Bu bir talimattır, kilit değildir.
@@ -286,8 +300,8 @@ rm -r ~/.claude/skills/persian-council
 - **Bütün koltuklarda aynı model oturur.** Seslerin rolü farklıdır, bilgisi aynıdır.
 - **Koltuklar birbirinden ayrıdır, kurulumdan ayrı değildir.** Claude Code, kullanıcının `CLAUDE.md` dosyalarını varsayılan olarak bu alt ajanlara da yükler.
 - **Sonuç değişebilir.** Kütüphane örneğinin iki koşusu da C'yi seçti, ama önerdikleri adımlar farklıydı.
-- **Denenmeyen:** dosyadan okunan not, birbirinden ayrılan hakemler, cevap vermeyen koltuk, zarar içeren karar, soru turu.
-- **Maliyet.** Beş deneme koşusu 141-178 saniye sürdü. Claude Code her biri için 1,25-1,55 ABD doları bildirdi.
+- **Denenmeyen:** birbirinden ayrılan hakemler, cevap vermeyen koltuk, zarar içeren karar, sorusu cevaplandıktan sonra süren koşu.
+- **Maliyet.** Altı deneme koşusu 141-178 saniye sürdü. Claude Code her biri için 1,25-1,55 ABD doları bildirdi.
 
 **Testler.** Altı test skill dosyasını denetler: mecliste kim oturuyor, hangi kâğıt kime gidiyor, ön izin var mı. Modelin talimatlara nasıl uyduğunu sınamazlar.
 
@@ -317,6 +331,6 @@ Pull request açan kişi, işin kendisine ait olduğunu ya da kaynağını belir
 
 © 2027 [serhatkucukler](https://www.linkedin.com/in/serhatkucukler/) · [CC BY 4.0](LICENSE)
 
-Gelenek [Herodot, Tarih 1.133](https://www.gutenberg.org/files/2707/2707-h/2707-h.htm) metninden, hamartia kavramı [Aristoteles, Poetika 13](https://www.gutenberg.org/files/1974/1974-h/1974-h.htm) metninden gelir. İkisi de alıntılanmadı, yeniden anlatıldı. Depoda üçüncü taraf kod yoktur. Görselleri Claude çizdi.
+Gelenek [Herodot, Tarih 1.133](https://www.gutenberg.org/files/2707/2707-h/2707-h.htm) metninden, hamartia kavramı [Aristoteles, Poetika 13](https://www.gutenberg.org/files/1974/1974-h/1974-h.htm) metninden gelir. Ares ile Athena'nın çarpışması Homeros'un İlyada'sındadır, [5. bölüm](https://classics.mit.edu/Homer/iliad.5.v.html) ve [21. bölüm](https://classics.mit.edu/Homer/iliad.21.xxi.html). Hiçbiri alıntılanmadı, yeniden anlatıldı. Depoda üçüncü taraf kod yoktur. Görselleri Claude çizdi.
 
 Bu README'nin [İngilizcesi](README.md) de var.
