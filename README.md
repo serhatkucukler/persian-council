@@ -28,6 +28,10 @@ Ares and Athena each speak once drunk and once sober, as separate subagents of C
 
 Then comes Hamartia, a word from Aristotle's Poetics: the error that brings down an otherwise decent hero. Here it is the seat that asks which weakness of the decider may be steering the decision. At the end, a neutral writer returns one decision with its reasons.
 
+![A card in three boxes about an invented library's late fees. Evening: Drunk Ares wants to scrap the fees, Drunk Athena wants one free month, soon. Morning: Sober Ares says the fees pay the repairs, Sober Athena wants to agree the work first. One report: one free month, then decide with numbers. Drunk Ares is overruled, and the report says why.](docs/images/en/social-preview.svg)
+
+*Figure: the same decision, asked drunk, asked sober, and the one report that follows.*
+
 ## What the council looks like
 
 **persian-council** is one skill file that seats eight roles around one decision.
@@ -318,14 +322,14 @@ No code or text was taken from these projects.
 
 ## Contribute
 
-Issues and pull requests are welcome, in English or Turkish. No code is needed to help.
+I'd love your help with this, and you don't need to write code. If this would be your first contribution on GitHub, this is a good place to start. English and Turkish are both fine.
 
-- **Without code:** an invented decision on which the two referees disagree, with the report it produced.
-- **With code:** a check in `tests/test_wiring.py` for a rule it does not cover yet, such as the single retry. Run `python3 -m unittest discover -s tests` before sending it.
+- **Without code:** make up a decision that splits the two referees, and share the report you got.
+- **With code:** pick a rule that `tests/test_wiring.py` doesn't check yet, such as the single retry, and add a test. `python3 -m unittest discover -s tests` runs them all.
 
-A small fix can go straight to a pull request. A new seat or a changed rule starts with [an issue](https://github.com/serhatkucukler/persian-council/issues/new/choose). An accepted change ships with the next release, and the contributor is credited there.
+Found something small? Send a pull request straight away. For a new seat or a rule change, [open an issue](https://github.com/serhatkucukler/persian-council/issues/new/choose) first so we can think it through together. Half-formed ideas are welcome too. If your change goes in, your name goes in the release notes.
 
-By opening a pull request, the contributor confirms that the work is their own or names its source, and shares it under this repository's license. Issues are public, so personal data does not belong there.
+Two small things. Please share work that is your own, or name its source; by opening a pull request, you agree to share it under this repository's license. Issues are public, so leave personal details out.
 
 ## License and credits
 

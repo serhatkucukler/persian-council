@@ -28,6 +28,10 @@ Ares ile Athena birer kez sarhoş, birer kez ayık konuşur; her biri Claude Cod
 
 Sonra Hamartia gelir. Bu kavram Aristoteles'in Poetika'sındandır: aslında kötü olmayan bir kahramanı düşüren hata. Burada, karar verenin hangi zayıf yanının kararı yönlendirdiğini soran koltuktur. Sonunda tarafsız bir yazar gerekçesiyle tek karar verir.
 
+![Uydurma bir kütüphanenin gecikme ücretini anlatan, üç kutulu İngilizce kart. Akşam: Sarhoş Ares ücreti kaldırmak ister, Sarhoş Athena yakında bir ücretsiz ay ister. Sabah: Ayık Ares ücretin onarımları karşıladığını söyler, Ayık Athena önce iş bölümünde anlaşmak ister. Tek rapor: bir ücretsiz ay, sonra sayılarla karar. Sarhoş Ares'in görüşü kabul edilmez, rapor nedenini yazar.](docs/images/en/social-preview.svg)
+
+*Resim: aynı karar önce sarhoşa, sonra ayığa sorulur, ardından tek rapor çıkar.*
+
 ## Meclis neye benziyor
 
 **persian-council**, yani Pers Meclisi, bir kararın çevresine sekiz rol oturtan tek bir skill dosyasıdır.
@@ -318,14 +322,14 @@ Bu projelerden kod ya da metin alınmadı.
 
 ## Katkı
 
-Issue ve pull request açılabilir, Türkçe ya da İngilizce. Katkı için kod bilmek gerekmez.
+Yardımına sevinirim, bunun için kod yazman da gerekmiyor. GitHub'daki ilk katkın olacaksa burası başlamak için güzel bir yer. Türkçe de yazabilirsin, İngilizce de.
 
-- **Kodsuz:** iki hakemin ayrıldığı uydurma bir karar ve ondan çıkan rapor.
-- **Kodla:** `tests/test_wiring.py` dosyasına, henüz kapsamadığı bir kural için denetim; örneğin tek seferlik yeniden deneme. Göndermeden önce `python3 -m unittest discover -s tests` çalıştırılır.
+- **Kodsuz:** iki hakemin ayrı düştüğü bir karar uydur ve çıkan raporu paylaş.
+- **Kodla:** `tests/test_wiring.py` dosyasının henüz bakmadığı bir kural seç, örneğin tek seferlik yeniden deneme, ve ona bir test ekle. Hepsini `python3 -m unittest discover -s tests` çalıştırır.
 
-Küçük düzeltme doğrudan pull request olabilir. Yeni koltuk ya da değişen kural için önce [issue](https://github.com/serhatkucukler/persian-council/issues/new/choose) açılır. Kabul edilen değişiklik sonraki sürümle yayımlanır ve katkı verenin adı orada anılır.
+Küçük bir şey mi buldun? Doğrudan pull request gönder. Yeni bir koltuk ya da kural değişikliği için önce [bir issue aç](https://github.com/serhatkucukler/persian-council/issues/new/choose), birlikte düşünelim. Yarım kalmış fikirler de olur. Değişikliğin eklenirse sürüm notlarında adın geçer.
 
-Pull request açan kişi, işin kendisine ait olduğunu ya da kaynağını belirttiğini onaylar ve onu bu deponun lisansıyla paylaşır. Issue'lar herkese açıktır, kişisel veri eklenmez.
+İki küçük rica. Paylaştığın iş senin olsun ya da kaynağını yaz; pull request açarak onu bu deponun lisansıyla paylaşmayı kabul edersin. Issue'ları herkes görebilir, kişisel bilgi yazma.
 
 ## Lisans ve atıf
 

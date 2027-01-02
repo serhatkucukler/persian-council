@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="t1 d1">
+<title id="t1">One decision, asked drunk and asked sober</title>
+<desc id="d1">A card in three boxes about an invented library's late fees. Evening: Drunk Ares wants to scrap the fees, Drunk Athena wants one free month, soon. Morning: Sober Ares says the fees pay the repairs, Sober Athena wants to agree the work first. One report: one free month, then decide with numbers. Drunk Ares is overruled, and the report says why.</desc>
+<style>
+text { fill: #22252E; }
+.s { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.b { font-weight: 700; }
+.mu { fill: #5B5E68; } .re { fill: #9C3A1F; } .bl { fill: #1F4E8C; } .gr { fill: #3B5F45; }
+</style>
+<defs>
+<pattern id="t" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE9E2"/><rect width="4" height="12" fill="#E9BCAC"/></pattern>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B5E68"/></marker>
+</defs>
+<rect width="1280" height="640" fill="#F7F4EE"/>
+<text x="64" y="112" data-w="1152" class="h b" font-size="58">Ask the decision drunk.</text>
+<text x="64" y="180" data-w="1152" class="h b bl" font-size="58">Ask it again sober.</text>
+
+<rect x="64" y="228" width="352" height="282" rx="12" fill="url(#t)" stroke="#9C3A1F" stroke-width="3"/>
+<rect x="80" y="292" width="320" height="202" rx="8" fill="#FFFFFF"/>
+<rect x="80" y="240" width="250" height="44" rx="8" fill="#FFFFFF"/>
+<text x="94" y="271" data-w="224" class="s b re" font-size="24">Evening, no fear</text>
+<path d="M370 228V246" stroke="#22252E" stroke-width="4"/><path d="M346 270L358 246H382L394 270z" fill="#22252E"/><circle cx="370" cy="276" r="10" fill="#E3A21A"/>
+<text x="96" y="336" data-w="292" class="s b" font-size="27">Drunk Ares</text>
+<text x="96" y="368" data-w="292" class="s mu" font-size="24">scrap the late fees</text>
+<text x="96" y="428" data-w="292" class="s b" font-size="27">Drunk Athena</text>
+<text x="96" y="460" data-w="292" class="s mu" font-size="24">one free month, soon</text>
+
+<rect x="464" y="228" width="352" height="282" rx="12" fill="#FFFFFF" stroke="#1F4E8C" stroke-width="3"/>
+<text x="496" y="271" data-w="308" class="s b bl" font-size="25">Morning, counting</text>
+<circle cx="770" cy="264" r="13" fill="#E3A21A"/><path d="M770 238V244M770 284V290M744 264H750M790 264H796M752 246L756 250M784 278L788 282M788 246L784 250M756 278L752 282" stroke="#E3A21A" stroke-width="4" stroke-linecap="round"/>
+<text x="496" y="336" data-w="308" class="s b" font-size="27">Sober Ares</text>
+<text x="496" y="368" data-w="308" class="s mu" font-size="24">fees pay the repairs</text>
+<text x="496" y="428" data-w="308" class="s b" font-size="27">Sober Athena</text>
+<text x="496" y="460" data-w="308" class="s mu" font-size="24">agree the work first</text>
+
+<rect x="864" y="228" width="352" height="282" rx="12" fill="#E6F0E8" stroke="#3B5F45" stroke-width="3"/>
+<text x="888" y="271" data-w="316" class="s b gr" font-size="25">One report</text>
+<text x="888" y="334" data-w="316" class="h b" font-size="36">One free month</text>
+<text x="888" y="374" data-w="316" class="s" font-size="24">then decide with numbers</text>
+<text x="888" y="428" data-w="316" class="s b mu" font-size="25">Overruled: Drunk Ares</text>
+<text x="888" y="462" data-w="316" class="s mu" font-size="24">and the report says why</text>
+
+<path d="M424 369H452" fill="none" stroke="#5B5E68" stroke-width="6" marker-end="url(#k)"/>
+<path d="M824 369H852" fill="none" stroke="#5B5E68" stroke-width="6" marker-end="url(#k)"/>
+<text x="64" y="568" data-w="1152" class="s b" font-size="30">A Claude Code skill for hard decisions · invented library, real run</text>
+<text x="64" y="606" data-w="1152" class="s mu" font-size="23">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/persian-council</text>
+</svg>
